@@ -61,6 +61,14 @@
         "x86_64": "x86_64-unknown-linux-gnu",
         "aarch64": "aarch64-unknown-linux-gnu"
       }
+    },
+    {
+      "name": "librepaper",
+      "repo": "LibrePaper/librepaper",
+      "rpm_pattern": "librepaper-*.ARCH.rpm",
+      "arches": {
+        "x86_64": "x86_64-unknown-linux-musl"
+      }
     }
   ]
 }
